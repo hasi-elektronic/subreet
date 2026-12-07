@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hi, ich bin Subreet</title>
+<meta name="claude:search" content="Eine persönliche Website über Subreet in Pink und Weiß, schlicht gestaltet. Sie stellt ihre Hobbys Zeichnen, Programmieren und Zeit mit Freunden und Familie vor. Mit einem kleinen Zeichenblock, auf dem Besucher selbst malen können. Eine einfache Über-mich-Seite oder Portfolio-Startseite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<style>
+/* VOICE: freundlich, ruhig, persönlich – "basic", nicht laut
+   IDEA: eine Seite aus einem Skizzenbuch
+   PICTURE: aufgeschlagenes Skizzenbuch mit Bleistift und Code-Klammern
+   COLOUR and TYPE: Weiß + kräftiges Pink #e0457b, zartes Rosa als Fläche; Nunito
+   LAYOUT: ein Kopfbereich, dann Bänder: Über mich, Hobbys, Zeichenblock, Footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1218);--soft:light-dark(#fdeef4,#2a1a23);--ink:light-dark(#2b1b24,#f6e9ef);--mute:light-dark(#6e5a65,#c9b3bf);--pink:light-dark(#e0457b,#ff7aa8);--line:light-dark(#f4cfdd,#4a2c3b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,38px);font-weight:800}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+a{color:var(--pink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:20px;color:var(--pink);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 2px;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--pink)}
+.hero{background:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,60px);font-weight:800}
+.hero h1 span{color:var(--pink)}
+.hero p{font-size:19px;color:var(--mute);max-width:32ch;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--pink);color:#fff;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:999px;min-height:44px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.art svg{width:100%;height:auto;display:block}
+.float{animation:f 5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-8px)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<nav>
+  <a class="logo" href="#start">Subreet</a>
+  <ul>
+    <li><a href="#ueber-mich">Über mich</a></li>
+    <li><a href="#hobbys">Hobbys</a></li>
+    <li><a href="#zeichnen">Mal mit!</a></li>
+  </ul>
+</nav>
+
+<header class="band hero" id="start">
+  <div class="wrap">
+    <div>
+      <h1>Hi, ich bin <span>Subreet</span>.</h1>
+      <p>Ich zeichne gern, programmiere gern und bin am liebsten mit Freunden und Familie unterwegs.</p>
+      <a class="btn" href="#hobbys">Mehr über mich</a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 520 380">
+        <defs>
+          <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff5f9"/></linearGradient>
+        </defs>
+        <ellipse cx="260" cy="350" rx="210" ry="16" fill="#e0457b" opacity=".15"/>
+        <g class="float">
+          <rect x="60" y="50" width="200" height="280" rx="10" fill="url(#pg)" stroke="#f4cfdd" stroke-width="3" transform="rotate(-3 160 190)"/>
+          <rect x="260" y="50" width="200" height="280" rx="10" fill="url(#pg)" stroke="#f4cfdd" stroke-width="3" transform="rotate(3 360 190)"/>
+          <g fill="#e0457b" opacity=".85">
+            <circle cx="258" cy="80" r="5"/><circle cx="258" cy="125" r="5"/><circle cx="258" cy="170" r="5"/><circle cx="258" cy="215" r="5"/><circle cx="258" cy="260" r="5"/><circle cx="258" cy="305" r="5"/>
+          </g>
+          <!-- linke Seite: Zeichnung -->
+          <g fill="none" stroke="#e0457b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M165 120c-28-34-80-6-55 32l55 52 55-52c25-38-27-66-55-32z" fill="#ffd3e2"/>
+            <path d="M100 250q30-25 60 0t60 0" stroke="#f08fb2"/>
+            <path d="M100 280q30-25 60 0t60 0" stroke="#f6b6cc"/>
+          </g>
+          <!-- rechte Seite: Code -->
+          <g font-family="ui-monospace,Consolas,monospace" font-size="22" font-weight="700">
+            <text x="300" y="115" fill="#e0457b">&lt;/&gt;</text>
+            <rect x="300" y="140" width="120" height="10" rx="5" fill="#f4cfdd"/>
+            <rect x="320" y="165" width="100" height="10" rx="5" fill="#f6b6cc"/>
+            <rect x="320" y="190" width="70" height="10" rx="5" fill="#f4cfdd"/>
+            <rect x="300" y="215" width="110" height="10" rx="5" fill="#f6b6cc"/>
+            <rect x="300" y="240" width="60" height="10" rx="5" fill="#f4cfdd"/>
+          </g>
+        </g>
+        <!-- Bleistift -->
+        <g transform="rotate(-35 420 300)">
+          <rect x="330" y="290" width="150" height="22" rx="4" fill="#e0457b"/>
+          <rect x="330" y="290" width="150" height="7" rx="3" fill="#ff8fb5"/>
+          <rect x="470" y="290" width="22" height="22" rx="4" fill="#f6b6cc"/>
+          <path d="M330 290l-26 11 26 11z" fill="#f5d7b8"/>
+          <path d="M311 298l-7 3 7 3z" fill="#2b1b24"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.about .wrap{max-width:760px}
+.about p{font-size:18px;margin:16px 0 0}
+.tag{display:inline-block;background:var(--soft);color:var(--pink);font-weight:700;border-radius:999px;padding:4px 14px;margin:14px 8px 0 0}
+</style>
+<section class="band about" id="ueber-mich">
+  <div class="wrap">
+    <h2>Über mich</h2>
+    <p>Hallo! Ich heiße Subreet. Ich bin kreativ, probiere gern Neues aus und mag es, wenn aus einer Idee etwas Echtes wird – egal ob auf Papier oder auf dem Bildschirm.</p>
+    <p>Gerade mache ich ein Praktikum bei einem IT-Betrieb und lerne dort, wie Computer, Netzwerke und Websites funktionieren. Diese Seite habe ich dort mit KI-Hilfe gebaut.</p>
+    <span class="tag">Kreativ</span><span class="tag">Neugierig</span><span class="tag">Teamplayerin</span>
+  </div>
+</section>
+
+<style>
+.hob{background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card svg{width:56px;height:56px;display:block;margin-bottom:14px}
+.card h3{font-size:22px;font-weight:800;margin-bottom:8px}
+.card p{margin:0;color:var(--mute)}
+</style>
+<section class="band hob" id="hobbys">
+  <div class="wrap">
+    <h2>Was ich gern mache</h2>
+    <div class="cards">
+      <article class="card">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#ffd3e2"/><path d="M18 38l4-12 14-14 8 8-14 14z" fill="#e0457b"/><path d="M18 38l4-12 8 8z" fill="#f5d7b8"/></svg>
+        <h3>Zeichnen</h3>
+        <p>Mit Stift und Papier halte ich Ideen, Figuren und Momente fest. Zeichnen ist für mich Entspannung und Kreativität zugleich.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#ffd3e2"/><path d="M22 20l-9 8 9 8M34 20l9 8-9 8M31 16l-6 24" fill="none" stroke="#e0457b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Programmieren</h3>
+        <p>Mich fasziniert, dass ein paar Zeilen Code eine ganze Website oder ein Spiel entstehen lassen. Ich lerne jeden Tag dazu.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#ffd3e2"/><circle cx="21" cy="22" r="6" fill="#e0457b"/><circle cx="36" cy="22" r="6" fill="#f08fb2"/><path d="M10 42c0-8 5-12 11-12s11 4 11 12zM25 42c0-8 5-12 11-12s11 4 11 12z" fill="#e0457b" opacity=".8"/></svg>
+        <h3>Freunde &amp; Familie</h3>
+        <p>Am schönsten ist es draußen mit den Menschen, die mir wichtig sind – spazieren, quatschen, lachen und einfach Zeit zusammen.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.pad{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;margin-top:22px}
+.board{position:relative;height:360px;border:2px dashed var(--line);border-radius:18px;background:#fff;touch-action:none;overflow:hidden}
+.board canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.tools{display:flex;flex-direction:column;gap:10px}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid transparent;cursor:pointer}
+.sw[aria-pressed=true]{border-color:var(--ink)}
+.sw:focus-visible,.clear:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.clear{min-height:44px;border-radius:999px;border:2px solid var(--pink);background:transparent;color:var(--pink);font:inherit;font-weight:800;padding:0 16px;cursor:pointer}
+.hint{color:var(--mute);margin:10px 0 0}
+@media(max-width:600px){.pad{grid-template-columns:1fr}.tools{flex-direction:row;flex-wrap:wrap}.board{height:300px}}
+</style>
+<section class="band" id="zeichnen">
+  <div class="wrap">
+    <h2>Mal mit!</h2>
+    <p class="hint">Weil ich so gern zeichne: Hier kannst du selbst etwas malen. Farbe wählen, losmalen.</p>
+    <div class="pad">
+      <div class="board"><canvas id="cv"></canvas></div>
+      <div class="tools" id="tools">
+        <button class="clear" id="clear" type="button">Löschen</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--pink);color:#fff;text-align:center;padding:28px 16px;font-weight:600}
+</style>
+<footer>Gemacht mit Liebe (und ein bisschen Code) von Subreet</footer>
+
+<script>
+{
+  const colors=['#e0457b','#f6b6cc','#2b1b24','#4aa3df','#f2b233'];
+  const tools=document.getElementById('tools'), clearBtn=document.getElementById('clear');
+  let color=colors[0];
+  colors.forEach((c,i)=>{
+    const b=document.createElement('button');
+    b.type='button';b.className='sw';b.style.background=c;
+    b.setAttribute('aria-label','Farbe '+(i+1));
+    b.setAttribute('aria-pressed',i===0?'true':'false');
+    b.addEventListener('click',()=>{color=c;tools.querySelectorAll('.sw').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')});
+    tools.insertBefore(b,clearBtn);
+  });
+  const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+  let drawing=false, last=null, snapshot=null;
+  const fit=()=>{
+    const r=cv.getBoundingClientRect(), d=window.devicePixelRatio||1;
+    if(cv.width) snapshot=cv.toDataURL();
+    cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);
+    ctx.setTransform(d,0,0,d,0,0);ctx.lineCap='round';ctx.lineJoin='round';
+    if(snapshot){const img=new Image();img.onload=()=>ctx.drawImage(img,0,0,r.width,r.height);img.src=snapshot}
+  };
+  const ro=new ResizeObserver(fit);ro.observe(cv);
+  const pos=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+  cv.addEventListener('pointerdown',e=>{drawing=true;last=pos(e);cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener('pointermove',e=>{
+    if(!drawing)return;const p=pos(e);
+    ctx.strokeStyle=color;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p;
+  });
+  const stop=()=>{drawing=false};
+  cv.addEventListener('pointerup',stop);cv.addEventListener('pointercancel',stop);
+  clearBtn.addEventListener('click',()=>{ctx.clearRect(0,0,cv.width,cv.height);snapshot=null});
+}
+</script>
+</body>
+</html>
